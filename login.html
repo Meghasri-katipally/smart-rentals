@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <style>
+    body {
+      background-image: url('assets/house.png'); /* Background image */
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      color: #ffffff;
+      margin: 0; /* Remove default margin */
+      height: 100vh; /* Full viewport height */
+      display: flex; /* Use flexbox for centering */
+      justify-content: center; /* Center horizontally */
+      align-items: center; /* Center vertically */
+    }
+
+    .container-box {
+      background: rgba(0, 0, 0, 0.7); /* Semi-transparent background */
+      padding: 20px;
+      border-radius: 10px;
+      width: 350px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      text-align: center;
+    }
+
+    .header-box .text {
+      font-size: 24px;
+      font-weight: bold;
+      color: #fff;
+    }
+
+    .underline {
+      width: 60%;
+      height: 2px;
+      background: #007bff;
+      margin: 10px auto;
+    }
+
+    .inputs .input {
+      margin: 15px 0;
+    }
+
+    .inputs .input input {
+      width: 90%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 16px;
+    }
+
+    .submit-container .submit {
+      margin: 10px;
+      padding: 10px 20px;
+      background: #007bff;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container-box">
+    <div class="header-box">
+      <div class="text" id="actionText">Sign Up</div>
+      <div class="underline"></div>
+    </div>
+    <div class="inputs">
+      <div class="input" id="nameInput">
+        <input type="text" id="name" placeholder="Enter Name">
+        <div class="error" id="nameError"></div>
+      </div>
+      <div class="input">
+        <input type="email" id="email" placeholder="Enter Email">
+        <div class="error" id="emailError"></div>
+      </div>
+      <div class="input">
+        <input type="password" id="password" placeholder="Enter Password">
+        <div class="error" id="passwordError"></div>
+      </div>
+    </div>
+    <div class="forgot-password" id="toggleText">
+      Already have an account? <span id="toggleAction">Log in here</span>
+    </div>
+    <div class="submit-container">
+      <div class="submit" id="signUpBtn">Sign Up</div>
+      <div class="submit gray" id="loginBtn">Login</div>
+    </div>
+  </div>
+</body>
+</html>

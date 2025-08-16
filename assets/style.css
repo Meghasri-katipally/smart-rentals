@@ -1,0 +1,27 @@
+body {
+    font-family: Arial, sans-serif;
+  }
+  
+  header {
+    background: rgba(0, 0, 0, 0.8);
+    padding: 10px 0;
+  }
+  
+  .header-bar a {
+    text-decoration: none;
+  }
+  
+  .search-btn {
+    background-color: #007bff;
+    border: none;
+    padding: 10px;
+    font-size: 1.2rem;
+  }
+  
+  .login-container,
+  .register-container {
+    background: rgba(0, 0, 0, 0.7);
+    border-radius: 8px;
+    padding: 30px;
+  }
+  
